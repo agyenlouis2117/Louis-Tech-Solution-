@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshBite Restaurant |Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fafafa;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      background: #fff;
+      border-bottom: 2px solid #eee;
+    }
+
+    /* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fafafa;
+}
+    header img {
+      width: 180px;
+    }
+    img {
+  max-width: 100%;
+  height: auto;
+}
+    /* Header */
+.header {
+  background: #2c3e50;
+  color: #fff;
+  padding: 1rem 0;
+}
+    .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color:orangered;
+  text-decoration: none;
+}
+
+.logo span {
+  color: green;
+}
+
+    .nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-link {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+}
+
+.nav-link a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-link a.active,
+.nav-link a:hover {
+  color: #e63946;
+}
+                         
+    nav {
+      background: #2c3e50;
+      padding: 10px;
+      text-align: center;
+      position: sticky; /* makes it stick */
+      top: 0;           /* sticks to the top */
+      z-index: 1000;    /* ensures it stays above other content */
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin: 40px;
+    }
+    h2 {
+      border-bottom: 2px solid #333;
+      padding-bottom: 5px;
+      color: #444;
+    }
+ .container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.menu-item {
+  flex: 1 1 300px; /* grows/shrinks but keeps a minimum width */
+}
+    .menu-item {
+      display: inline-block;
+      width: 30%;
+      margin: 1%;
+      text-align: center;
+      vertical-align: top;
+    }
+    .menu-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .menu-item img:hover {
+      transform: scale(1.05);
+    }
+    .menu-item h3 {
+      margin-top: 10px;
+      font-size: 1.1em;
+      color: #222;
+    }
+    .price {
+      font-weight: bold;
+      color: #27ae60;
+      margin-top: 5px;
+    }
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    footer h3 {
+      margin-bottom: 10px;
+    }
+    footer p {
+      margin: 5px 0;
+    }
+
+    /* Mobile first */
+body {
+  font-size: 16px;
+}
+
+/* Tablets */
+@media (min-width: 600px) {
+  body {
+    font-size: 18px;
+  }
+  .nav {
+    display: flex;
+    justify-content: space-around;
+  }
+}
+
+/* Laptops/Desktops */
+@media (min-width: 1024px) {
+  body {
+    font-size: 20px;
+  }
+  .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+    /* Back to Top Button */
+    #backToTop {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #27ae60;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      display: none;
+    }
+    #backToTop:hover {
+      background: #2ecc71;
+    }
+  </style>
+</head>
+<body>
+  <!-- Logo -->
+  <header id="top">
+    <img src="images/logo.png.png" alt="FreshBite Restaurant Logo">
+  </header>
+<header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Fresh<span>Bite</span></a>
+
+            <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+            <nav class="nav" id="nav">
+                <ul class="nav-link">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+  <!-- Sticky Navigation Bar -->
+  <nav>
+    <a href="#meals">Meals</a>
+    <a href="#drinks">Drinks</a>
+    <a href="#desserts">Desserts</a>
+  </nav>
+
+  <!-- Meals Section -->
+  <section id="meals">
+    <h2>Main Meals</h2>
+    <div class="menu-item">
+      <img src="images/grilled-chicken.jpg.jfif" alt="Grilled Chicken with Rice and Vegetables">
+      <h3>Grilled Chicken with Rice and Vegetables</h3>
+      <div class="price">$8.00</div>
+    </div>
+    <div class="menu-item">
+      <img src="images/beef-burger.jpg.jfif" alt="Beef Burger with Fries and Salad">
+      <h3>Beef Burger with Fries and Salad</h3>
+      <div class="price">$6.50</div>
+    </div>
+    <div class="menu-item">
+      <img src="images/fried-fish.jpg.jfif" alt="Fried Fish with Chips and Sauce">
+      <h3>Fried Fish with Chips and Sauce</h3>
+      <div class="price">$7.50</div>
+    </div>
+  </section>
+
+  <!-- Drinks Section -->
+  <section id="drinks">
+    <h2>Drinks</h2>
+    <div class="menu-item">
+      <img src="images/orange-juice.jpg.jfif" alt="Fresh Orange Juice">
+      <h3>Fresh Orange Juice</h3>
+      <div class="price">$2.50</div>
+    </div>
+    <div class="menu-item">
+      <img src="images/fruit-smoothie.jpg.jfif" alt="Fruit Smoothie">
+      <h3>Fruit Smoothie</h3>
+      <div class="price">$3.00</div>
+    </div>
+    <div class="menu-item">
+      <img src="images/coffee.jpg.jfif" alt="Coffee Cup">
+      <h3>Coffee</h3>
+      <div class="price">$3.00</div>
+    </div>
+  </section>
+
+  <!-- Desserts Section -->
+  <section id="desserts">
+    <h2>Desserts</h2>
+    <div class="menu-item">
+      <img src="images/chocolate-cake.jpg.jfif" alt="Chocolate Cake">
+      <h3>Chocolate Cake</h3>
+      <div class="price">$3.50</div>
+    </div>
+    <div class="menu-item">
+      <img src="images/ice-cream.jpg.jfif" alt="Ice Cream">
+      <h3>Ice Cream (Vanilla, Strawberry, Chocolate)</h3>
+      <div class="price">$2.80</div>
+    </div>
+    <div class="menu-item">
+      <img src="images/fruit-salad.jpg.jfif" alt="Fruit Salad">
+      <h3>Fruit Salad</h3>
+      <div class="price">$3.20</div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <h3>Contact Us</h3>
+    <p>📍 Ks City Road, Tanoso, Ghana</p>
+    <p>📞 +233 500 943 173</p>
+    <p>✉️ itegroup1@freshbite.com</p>
+    <h3>Opening Hours</h3>
+    <p>Mon - Fri: 9:00 AM - 10:00 PM</p>
+    <p>Sat - Sun: 10:00 AM - 11:00 PM</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop">⬆ Back to Top</button>
+
+  <script>
+    // Show button when scrolling down
+    window.onscroll = function() {
+      const btn = document.getElementById("backToTop");
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+    // Smooth scroll to top
+    document.getElementById("backToTop").onclick = function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+</body>
+</html>

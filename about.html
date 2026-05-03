@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>FreshBite Restuarant|About</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>    
+<body>
+    <style>
+        header {
+      text-align: center;
+      padding: 20px;
+      background: #fff;
+      border-bottom: 2px solid #eee;
+    }
+    header img {
+      width: 180px;
+    }
+    img {
+  max-width: 100%;
+  height: auto;
+}
+    </style>
+    <header id="top">
+    <img src="images/logo.png.png" alt="FreshBite Restaurant Logo">
+  </header>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Fresh<span>Bite</span></a>
+
+            <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+            <nav class="nav" id="nav">
+                <ul class="nav-link">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>About Us</h1>
+            <p>Learn more about our story, mission, and values.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container two-column">
+            <div>
+                <h2>Our story</h2>
+                <p>
+                    FreshBite Restuarant was founded to provide delicious, affordable, and nutritious meals in a welcoming environment. Since our beginning, we have focused on combining excellent customer service with fresh food.
+                </p>
+
+                <P>
+                    We believe food brings people together, so our restaurant is designed to offer comfort, quality, and memorable experiences.
+                </P>
+            </div>
+
+            <div class="card">
+                <h3>Mission</h3>
+                <p>
+                    To serve high-quality meals that satisfy customers while promoting comfort, cleanliness, and hospitality.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt-bg">
+        <div class="container">
+           <h2 class="section-title">Our Core Values</h2>
+           <div class="grid-3">
+            <div class="card">
+                <h3>Quality</h3>
+                <p>We never compromise on the freshness and taste of our meals.</p>
+            </div>
+
+            <div class="card">
+                <h3>Hygiene</h3>
+                <p>We maintain the highest standards of cleanliness in food preparation.</p>
+            </div>
+
+            <div class="card">
+                <h3>Customer Care</h3>
+                <p>Our customers are at the center of everything we do.</p>
+            </div>
+           </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">What Make Us Different</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Friendly Staff</h3>
+                    <p>Our professional and welcoming team ensures every guest feels at home.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Comfortable Space</h3>
+                    <p>Our restaurant provides a peaceful and relaxing environment for individuals and families.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy;<span id="year"></span>FreshBite Restuarant. All rights reserved.</p>
+        </div>
+    </footer>
+     <!-- Back to Top Button -->
+  <button id="backToTop">⬆ Back to Top</button>
+
+  <script>
+    // Show button when scrolling down
+    window.onscroll = function() {
+      const btn = document.getElementById("backToTop");
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+    // Smooth scroll to top
+    document.getElementById("backToTop").onclick = function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+
+    <script src="freshbite.js"></script>
+    </body>
+    </html>
