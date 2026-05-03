@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>FreshBite Restuarant|Home</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>    
+<body>
+    <style>
+        header {
+      text-align: center;
+      padding: 20px;
+      background: #fff;
+      border-bottom: 2px solid #eee;
+    }
+    header img {
+      width: 180px;
+    }
+    img {
+  max-width: 100%;
+  height: auto;
+}
+    </style>
+    <header id="top">
+    <img src="images/logo.png.png" alt="FreshBite Restaurant Logo">
+  </header>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Fresh<span>Bite</span></a>
+
+            <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+            <nav class="nav" id="nav">
+                <ul class="nav-link">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <div>
+                <h1>Delicious Meals, Warm Atmosphere</h1>
+                <p>
+                    Welcome to FreshBite Restuarant, where taste meets comfort.
+                    We serve freshly prepared meals made from quality ingredients.
+                </p>
+                <a href="menu.html" class="btn">View Our Menu</a>
+            </div>
+            <div class="hero-card">
+                <h3>Opening Hours</h3>
+                <p>Mon-Fri: 8:00AM-10:00PM</p>
+                <p>Sat-Sun: 9:00AM-11:00PM</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Fresh ingredients</h3>
+                    <p>We use carefully selected ingredients to prepare healthy and tasty meals.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Fast Service</h3>
+                    <p>Our team is dedicated to serving you quickly without compromising quality.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Cozy Environment</h3>
+                    <p>Enjoy a relaxing and friendly dining experience  with family and friends.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="specials section alt-bg">
+        <div class="container">
+            <h2 class="section-title">Popular Dishes</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Grilled Chicken</h3>
+                    <p>Served with seasoned rice and fresh vegetables.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Beef Burger</h3>
+                    <p>Juicy beef patty with cheese, lettuce, and crispy fries. </p>
+                </div>
+
+                <div class=" card">
+                    <h3>Fruit Smoothie</h3>
+                    <p>A refreshing blend of seasonal fruits perfect for any time of day.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta section">
+        <div class="container cta-box">
+            <h2>Ready to dine with us?</h2>
+            <p>Visit our menu page and discover your next favorite meal.</p>
+            <a href="contact.html" class="btn">Contact Us</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy;<span id="year"></span>FreshBite Restuarant. All rights reserved.</p>
+        </div>
+    </footer>
+     <!-- Back to Top Button -->
+  <button id="backToTop">⬆ Back to Top</button>
+
+  <script>
+    // Show button when scrolling down
+    window.onscroll = function() {
+      const btn = document.getElementById("backToTop");
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+    // Smooth scroll to top
+    document.getElementById("backToTop").onclick = function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+
+    <script src="freshbite.js"></script>
+    </body>
+    </html>
